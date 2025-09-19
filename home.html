@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pavan Shopping Mall - Home</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+        header {
+            background-color: yellow;
+            padding: 20px;
+            text-align: center;
+            border-bottom: 1px solid #ddd;
+        }
+        header h1 {
+            color: blue;
+        }
+        nav {
+            background-color: #333;
+            color: #fff;
+            padding: 10px;
+            text-align: center;
+        }
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 20px auto;
+            padding: 0 20px;
+        }
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+        .product-card {
+            background-color: #fff;
+            border: 1px solid #ddd;
+            padding: 15px;
+            text-align: center;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        .product-card img {
+            max-width: 100%;
+            height: auto;
+            margin-bottom: 10px;
+        }
+        .product-card h3 {
+            font-size: 1.2em;
+            margin: 10px 0;
+        }
+        .product-card p.price {
+            font-size: 1.1em;
+            color: #e94e77;
+            font-weight: bold;
+        }
+        .product-card button {
+            background-color: #e94e77;
+            color: #fff;
+            border: none;
+            padding: 10px 20px;
+            cursor: pointer;
+            font-size: 1em;
+            transition: background-color 0.3s;
+        }
+        .product-card button:hover {
+            background-color: #d63d6b;
+        }
+        .promotion-banner {
+            background-color: #fffacd; /* Lemon Chiffon */
+            padding: 20px;
+            text-align: center;
+            margin-bottom: 40px;
+            border: 1px dashed #e94e77;
+        }
+        .promotion-banner h3 {
+            color: #e94e77;
+        }
+        .button {
+            display: inline-block;
+            background-color: #4e9ee9; /* A nice blue */
+            color: #fff;
+            padding: 10px 20px;
+            text-decoration: none;
+            border-radius: 5px;
+            transition: background-color 0.3s;
+        }
+        .button:hover {
+            background-color: #3b7db2;
+        }
+        footer {
+            background-color: #333;
+            color: #fff;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+
+    <header style="background-color: yellow;">
+        <h1 style="color: blue;">pavan shoping mall</h1>
+        <p>Fashion for Every You</p>
+    </header>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="shop.html">Shop</a>
+        <a href="about.html">About Us</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <div class="container">
+        <h2>Welcome to Pavan Shopping Mall!</h2>
+        <p>Discover the latest trends and timeless classics at unbeatable prices. We offer a curated collection of fashion for every style and occasion. From casual wear to elegant outfits, find your perfect look with us.</p>
+        
+        <div class="promotion-banner">
+            <h3>Special Offer: 20% Off All New Arrivals!</h3>
+            <p>Hurry! This week only. Explore our new collection and update your wardrobe for less.</p>
+            <a href="shop.html" class="button">Shop Now</a>
+        </div>
+        
+        <h2>Featured Products</h2>
+        <div class="product-grid">
+            <div class="product-card">
+                <img src="https://via.placeholder.com/250" alt="Product 1">
+                <h3>Classic Denim Jacket</h3>
+                <p>A timeless piece for any wardrobe.</p>
+                <p class="price">₹59.99</p>
+                <button>Add to Cart</button>
+            </div>
+            <div class="product-card">
+                <img src="https://via.placeholder.com/250" alt="Product 2">
+                <h3>Floral Summer Dress</h3>
+                <p>Light and breezy, perfect for sunny days.</p>
+                <p class="price">₹34.50</p>
+                <button>Add to Cart</button>
+            </div>
+            <div class="product-card">
+                <img src="https://via.placeholder.com/250" alt="Product 3">
+                <h3>Men's Casual Shirt</h3>
+                <p>Comfort and style in one.</p>
+                <p class="price">₹29.99</p>
+                <button>Add to Cart</button>
+            </div>
+            <div class="product-card">
+                <img src="https://via.placeholder.com/250" alt="Product 4">
+                <h3>High-Waisted Jeans</h3>
+                <p>Flattering fit and ultimate comfort.</p>
+                <p class="price">₹45.00</p>
+                <button>Add to Cart</button>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 Pavan Shopping Mall. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
